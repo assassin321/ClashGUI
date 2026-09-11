@@ -55,7 +55,7 @@ func main() {
 			WindowIsTranslucent:  true,
 			About: &mac.AboutInfo{
 				Title:   bridge.Env.AppName,
-				Message: "© 2026 GUI.for.Cores",
+				Message: "© 2026 assassin321",
 				Icon:    icon,
 			},
 		},

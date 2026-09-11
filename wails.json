@@ -8,11 +8,11 @@
   "frontend:dev:serverUrl": "auto",
   "wailsjsdir": "frontend/src/bridge",
   "author": {
-    "name": "GUI.for.Cores",
-    "email": "GUI.for.Cores@github.com"
+    "name": "assassin321",
+    "email": "assassin321@github.com"
   },
   "info": {
     "copyright": "Copyright",
-    "comments": "https://github.com/GUI-for-Cores"
+    "comments": "https://github.com/ClashGUI"
   }
 }
